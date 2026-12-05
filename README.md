@@ -53,3 +53,7 @@ This project is configured to automatically deploy to GitHub Pages on push to th
 - Vanilla JavaScript for game logic
 - GitHub Actions for CI/CD
 - GitHub Pages for hosting
+
+## Privacy
+
+Work documents must never be made public. Do not commit office standards, client or job files, or credentials to this repository. Every pull request runs a [work-document privacy check](.github/workflows/work-docs-privacy.yml). Run `python3 .github/scripts/check_work_docs.py` locally, or install the [pre-commit hook](.pre-commit-config.yaml).

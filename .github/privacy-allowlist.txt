@@ -1,0 +1,3 @@
+# Synthetic or previously reviewed exceptions to the work-document check.
+# One entry per line: path:relative/path  or  email:name@example.com
+# Do not use this file to publish office standards, client files, or real job data.
